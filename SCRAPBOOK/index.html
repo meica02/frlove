@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Scrapbook</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="album">
+
+    <!-- COVER -->
+
+    <div class="cover" id="cover">
+
+        <div class="line"></div>
+
+        <h1>Our Scrapbook</h1>
+
+        <p>every page holds a memory.</p>
+
+        <button id="openBook">
+            Open Album
+        </button>
+
+    </div>
+
+
+    <div class="scrapbook hidden" id="scrapbook">
+
+        <div class="paper">
+
+            <div class="tape"></div>
+
+            <img id="photo">
+
+            <p id="caption"></p>
+
+        </div>
+
+    </div>
+
+
+    <div class="controller hidden" id="controller">
+
+        <button id="prev">←</button>
+
+        <span id="pageNumber"></span>
+
+        <button id="next">→</button>
+
+    </div>
+
+</div>
+<audio id="music" loop>
+
+<source src="aset/musik/coldplay.mp3"audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
